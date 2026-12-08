@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gate - Creator links</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#" aria-label="Gate home">
+      <span class="brand-mark"><span></span><span></span></span>
+      <span>gate</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary navigation">
+      <button class="nav-item active" data-view="dashboard">
+        <i data-lucide="layout-grid"></i><span>Overview</span>
+      </button>
+      <button class="nav-item" data-view="links">
+        <i data-lucide="link-2"></i><span>Links</span><span class="nav-count">8</span>
+      </button>
+      <button class="nav-item" data-view="purchases">
+        <i data-lucide="shopping-bag"></i><span>Purchases</span>
+      </button>
+      <button class="nav-item" data-view="analytics">
+        <i data-lucide="chart-no-axes-combined"></i><span>Analytics</span>
+      </button>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <button class="nav-item"><i data-lucide="circle-help"></i><span>Help center</span></button>
+      <div class="profile">
+        <div class="avatar">AM</div>
+        <div class="profile-copy"><strong>Alex Morgan</strong><span>@alexm</span></div>
+        <button class="icon-button" aria-label="Account menu"><i data-lucide="ellipsis"></i></button>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="mobile-menu icon-button" aria-label="Open menu"><i data-lucide="menu"></i></button>
+      <div>
+        <p class="eyebrow">Creator dashboard</p>
+        <h1>Good morning, Alex</h1>
+      </div>
+      <div class="top-actions">
+        <button class="wallet-button" id="walletButton">
+          <span class="status-dot"></span>
+          <span id="walletLabel">Wallet connected</span>
+          <i data-lucide="chevron-down"></i>
+        </button>
+        <button class="primary-button" id="createLinkButton"><i data-lucide="plus"></i><span>Create link</span></button>
+      </div>
+    </header>
+
+    <section class="stats-grid" aria-label="Summary statistics">
+      <article class="stat-card">
+        <div class="stat-heading"><span>Revenue</span><i data-lucide="circle-dollar-sign"></i></div>
+        <strong>$1,284.50</strong>
+        <div class="stat-detail positive"><i data-lucide="arrow-up-right"></i><span>18.4% this month</span></div>
+      </article>
+      <article class="stat-card">
+        <div class="stat-heading"><span>Unlocks</span><i data-lucide="unlock-keyhole"></i></div>
+        <strong>486</strong>
+        <div class="stat-detail positive"><i data-lucide="arrow-up-right"></i><span>12.2% this month</span></div>
+      </article>
+      <article class="stat-card">
+        <div class="stat-heading"><span>Conversion</span><i data-lucide="mouse-pointer-click"></i></div>
+        <strong>64.8%</strong>
+        <div class="stat-detail positive"><i data-lucide="arrow-up-right"></i><span>4.1% this month</span></div>
+      </article>
+      <article class="stat-card">
+        <div class="stat-heading"><span>Active links</span><i data-lucide="link"></i></div>
+        <strong>8</strong>
+        <div class="stat-detail"><span>2 updated today</span></div>
+      </article>
+    </section>
+
+    <section class="insights-grid">
+      <article class="chart-card">
+        <div class="card-heading">
+          <div><p class="eyebrow">Last 30 days</p><h2>Revenue</h2></div>
+          <button class="period-button">This month <i data-lucide="chevron-down"></i></button>
+        </div>
+        <div class="chart-summary"><strong>$1,284.50</strong><span><i data-lucide="arrow-up-right"></i>18.4%</span></div>
+        <div class="bar-chart" aria-label="Revenue chart">
+          <div style="--h:38%"><span>$120</span></div><div style="--h:52%"><span>$168</span></div><div style="--h:44%"><span>$142</span></div><div style="--h:66%"><span>$214</span></div><div style="--h:58%"><span>$188</span></div><div style="--h:78%"><span>$252</span></div><div class="active" style="--h:91%"><span>$294</span></div>
+        </div>
+        <div class="chart-labels"><span>May 1</span><span>May 7</span><span>May 13</span><span>May 19</span><span>May 25</span><span>May 30</span></div>
+      </article>
+
+      <article class="activity-card">
+        <div class="card-heading"><div><p class="eyebrow">Payments</p><h2>Recent activity</h2></div><button class="text-button">View all</button></div>
+        <div class="activity-list">
+          <div class="activity-item"><div class="buyer-avatar">JR</div><div><strong>Jamie R.</strong><span>Calculus II guide</span></div><b>+$12.00</b></div>
+          <div class="activity-item"><div class="buyer-avatar sand">MK</div><div><strong>Max K.</strong><span>Physics formula sheet</span></div><b>+$5.00</b></div>
+          <div class="activity-item"><div class="buyer-avatar blue">SL</div><div><strong>Sam L.</strong><span>Chemistry final notes</span></div><b>+$8.00</b></div>
+          <div class="activity-item"><div class="buyer-avatar rose">DN</div><div><strong>Drew N.</strong><span>Calculus II guide</span></div><b>+$12.00</b></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="content-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">Content</p><h2>Your links</h2></div>
+        <div class="section-actions">
+          <label class="search-box">
+            <i data-lucide="search"></i>
+            <input id="searchInput" type="search" placeholder="Search links" aria-label="Search links">
+          </label>
+          <button class="filter-button" id="filterButton"><i data-lucide="sliders-horizontal"></i><span>Filter</span></button>
+        </div>
+      </div>
+
+      <div class="link-list" id="linkList">
+        <article class="link-row" data-title="Complete Guide to Calculus II">
+          <div class="cover cover-green"><span>CALC</span><strong>II</strong></div>
+          <div class="link-info">
+            <div class="title-line"><h3>Complete Guide to Calculus II</h3><span class="status live">Live</span></div>
+            <div class="meta"><span>gate.so/alex/calculus</span><span class="dot">&middot;</span><span>Updated 2h ago</span></div>
+          </div>
+          <div class="link-metric"><span>Price</span><strong>$12.00</strong></div>
+          <div class="link-metric"><span>Unlocks</span><strong>124</strong></div>
+          <div class="link-metric revenue"><span>Revenue</span><strong>$1,488</strong></div>
+          <div class="row-actions"><button class="icon-button copy-button" aria-label="Copy link"><i data-lucide="copy"></i></button><button class="icon-button row-menu" aria-label="Link options"><i data-lucide="ellipsis"></i></button></div>
+        </article>
+
+        <article class="link-row" data-title="Organic Chemistry Final Notes">
+          <div class="cover cover-yellow"><span>CHEM</span><strong>FINALS</strong></div>
+          <div class="link-info">
+            <div class="title-line"><h3>Organic Chemistry Final Notes</h3><span class="status live">Live</span></div>
+            <div class="meta"><span>gate.so/alex/ochem-notes</span><span class="dot">&middot;</span><span>Updated yesterday</span></div>
+          </div>
+          <div class="link-metric"><span>Price</span><strong>$8.00</strong></div>
+          <div class="link-metric"><span>Unlocks</span><strong>89</strong></div>
+          <div class="link-metric revenue"><span>Revenue</span><strong>$712</strong></div>
+          <div class="row-actions"><button class="icon-button copy-button" aria-label="Copy link"><i data-lucide="copy"></i></button><button class="icon-button row-menu" aria-label="Link options"><i data-lucide="ellipsis"></i></button></div>
+        </article>
+
+        <article class="link-row" data-title="Data Structures Exam Bundle">
+          <div class="cover cover-blue"><span>CS</span><strong>201</strong></div>
+          <div class="link-info">
+            <div class="title-line"><h3>Data Structures Exam Bundle</h3><span class="status draft">Draft</span></div>
+            <div class="meta"><span>gate.so/alex/dsa-bundle</span><span class="dot">&middot;</span><span>Updated 3d ago</span></div>
+          </div>
+          <div class="link-metric"><span>Price</span><strong>$15.00</strong></div>
+          <div class="link-metric"><span>Unlocks</span><strong>0</strong></div>
+          <div class="link-metric revenue"><span>Revenue</span><strong>$0</strong></div>
+          <div class="row-actions"><button class="icon-button copy-button" aria-label="Copy link"><i data-lucide="copy"></i></button><button class="icon-button row-menu" aria-label="Link options"><i data-lucide="ellipsis"></i></button></div>
+        </article>
+
+        <article class="link-row" data-title="Physics II Formula Sheet">
+          <div class="cover cover-coral"><span>PHYSICS</span><strong>II</strong></div>
+          <div class="link-info">
+            <div class="title-line"><h3>Physics II Formula Sheet</h3><span class="status live">Live</span></div>
+            <div class="meta"><span>gate.so/alex/physics-formulas</span><span class="dot">&middot;</span><span>Updated 5d ago</span></div>
+          </div>
+          <div class="link-metric"><span>Price</span><strong>$5.00</strong></div>
+          <div class="link-metric"><span>Unlocks</span><strong>273</strong></div>
+          <div class="link-metric revenue"><span>Revenue</span><strong>$1,365</strong></div>
+          <div class="row-actions"><button class="icon-button copy-button" aria-label="Copy link"><i data-lucide="copy"></i></button><button class="icon-button row-menu" aria-label="Link options"><i data-lucide="ellipsis"></i></button></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="createModal" aria-hidden="true">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <div><p class="eyebrow">New content</p><h2 id="modalTitle">Create a paid link</h2></div>
+        <button class="icon-button" id="closeModal" aria-label="Close"><i data-lucide="x"></i></button>
+      </div>
+      <form id="createForm">
+        <label class="field"><span>Title</span><input id="titleInput" required placeholder="e.g. Calculus II exam guide"></label>
+        <label class="field"><span>Destination link</span><input required type="url" placeholder="https://drive.google.com/..."></label>
+        <div class="field-row">
+          <label class="field"><span>Price</span><div class="price-input"><input required type="number" min="1" step="0.01" value="10"><b>USDC</b></div></label>
+          <label class="field"><span>Custom slug</span><input required placeholder="exam-guide"></label>
+        </div>
+        <div class="fee-note"><i data-lucide="badge-check"></i><span><strong>Instant payout</strong> Creators keep 100%. You receive USDC directly.</span></div>
+        <button class="primary-button modal-submit" type="submit">Create paid link</button>
+      </form>
+    </section>
+  </div>
+
+  <div class="filter-popover" id="filterPopover" aria-hidden="true">
+    <button data-filter="all" class="selected"><span>All links</span><i data-lucide="check"></i></button>
+    <button data-filter="live"><span>Live</span><b>3</b></button>
+    <button data-filter="draft"><span>Draft</span><b>1</b></button>
+  </div>
+
+  <div class="toast" id="toast"><i data-lucide="check"></i><span>Link created</span></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
