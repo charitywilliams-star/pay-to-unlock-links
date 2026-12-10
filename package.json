@@ -1,0 +1,29 @@
+{
+  "name": "gate-pay-to-unlock-links",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "contracts"
+  ],
+  "overrides": {
+    "ethers": {
+      "ws": "^8.23.1"
+    }
+  },
+  "scripts": {
+    "dev": "npm run dev --workspace frontend",
+    "dev:api": "npm run dev --workspace backend",
+    "lint": "eslint frontend/src backend/src contracts/hardhat.config.ts contracts/test",
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "test:contracts": "npm run test --workspace contracts",
+    "export:contract-abis": "npm run export:abi --workspace contracts"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.35.0",
+    "eslint": "^9.35.0",
+    "globals": "^16.3.0",
+    "typescript-eslint": "^8.41.0"
+  }
+}
